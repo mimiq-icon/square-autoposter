@@ -1,21 +1,6 @@
 {
   "posted": [
     {
-      "title": "Senate Democrats urge SEC to scrap crypto, tokenized stock exemptions",
-      "link": "https://cointelegraph.com/news/senate-democrats-urge-sec-to-scrap-crypto-tokenized-stock-exemptions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1795669122571,
-      "status": "posted"
-    },
-    {
-      "title": "Bitcoin ETF November outflows top $5B, Morgan Stanley bucks trend",
-      "link": "https://cointelegraph.com/markets/morgan-stanley-bitcoin-etf-trend-outflows-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1795705583009,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
       "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
       "link": "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025",
       "source": "The Block",
@@ -49,6 +34,14 @@
       "source": "CryptoSlate",
       "at": 1795912370234,
       "status": "posted"
+    },
+    {
+      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "source": "Decrypt",
+      "at": 1795974273809,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }

@@ -1,13 +1,6 @@
 {
   "posted": [
     {
-      "title": "Fidelity files for spot Chainlink ETF with planned Nasdaq listing",
-      "link": "https://www.theblock.co/news/business/2026-11-25-fidelity-chainlink-etf-nasdaq-listing-446735",
-      "source": "The Block",
-      "at": 1795645686447,
-      "status": "posted"
-    },
-    {
       "title": "Senate Democrats urge SEC to scrap crypto, tokenized stock exemptions",
       "link": "https://cointelegraph.com/news/senate-democrats-urge-sec-to-scrap-crypto-tokenized-stock-exemptions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -48,6 +41,13 @@
       "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
       "source": "CoinDesk",
       "at": 1795891986034,
+      "status": "posted"
+    },
+    {
+      "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
+      "link": "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
+      "source": "CryptoSlate",
+      "at": 1795912370234,
       "status": "posted"
     }
   ]

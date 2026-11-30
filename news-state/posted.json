@@ -1,20 +1,6 @@
 {
   "posted": [
     {
-      "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025",
-      "source": "The Block",
-      "at": 1795767479166,
-      "status": "posted"
-    },
-    {
-      "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
-      "link": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-      "source": "Decrypt",
-      "at": 1795805665428,
-      "status": "posted"
-    },
-    {
       "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
       "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
       "source": "CoinDesk",
@@ -48,6 +34,13 @@
       "link": "https://cryptoslate.com/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out/",
       "source": "CryptoSlate",
       "at": 1796025953095,
+      "status": "posted"
+    },
+    {
+      "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
+      "link": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/",
+      "source": "CryptoSlate",
+      "at": 1796073684605,
       "status": "posted"
     }
   ]

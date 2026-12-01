@@ -1,13 +1,6 @@
 {
   "posted": [
     {
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "source": "CoinDesk",
-      "at": 1795861054383,
-      "status": "posted"
-    },
-    {
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
       "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
       "source": "CoinDesk",
@@ -42,6 +35,14 @@
       "source": "CryptoSlate",
       "at": 1796073684605,
       "status": "posted"
+    },
+    {
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "at": 1796122135045,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }

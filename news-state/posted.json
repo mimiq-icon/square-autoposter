@@ -1,20 +1,6 @@
 {
   "posted": [
     {
-      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-      "source": "CoinDesk",
-      "at": 1795891986034,
-      "status": "posted"
-    },
-    {
-      "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
-      "link": "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
-      "source": "CryptoSlate",
-      "at": 1795912370234,
-      "status": "posted"
-    },
-    {
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
       "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
       "source": "Decrypt",
@@ -43,6 +29,13 @@
       "at": 1796122135045,
       "status": "posted",
       "etfFlow": "BTC"
+    },
+    {
+      "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+      "source": "The Block",
+      "at": 1796201740239,
+      "status": "posted"
     }
   ]
 }

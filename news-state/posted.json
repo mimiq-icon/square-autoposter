@@ -1,21 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-      "source": "Decrypt",
-      "at": 1795974273809,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
-      "title": "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out",
-      "link": "https://cryptoslate.com/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out/",
-      "source": "CryptoSlate",
-      "at": 1796025953095,
-      "status": "posted"
-    },
-    {
       "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
       "link": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/",
       "source": "CryptoSlate",
@@ -35,6 +20,13 @@
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
       "source": "The Block",
       "at": 1796201740239,
+      "status": "posted"
+    },
+    {
+      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
+      "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+      "source": "The Block",
+      "at": 1796297190183,
       "status": "posted"
     }
   ]

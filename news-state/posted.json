@@ -1,21 +1,6 @@
 {
   "posted": [
     {
-      "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
-      "link": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/",
-      "source": "CryptoSlate",
-      "at": 1796073684605,
-      "status": "posted"
-    },
-    {
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1796122135045,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
       "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
       "source": "The Block",
@@ -27,6 +12,13 @@
       "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
       "source": "The Block",
       "at": 1796297190183,
+      "status": "posted"
+    },
+    {
+      "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
+      "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
+      "source": "CryptoSlate",
+      "at": 1796403371746,
       "status": "posted"
     }
   ]

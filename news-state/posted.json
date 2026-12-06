@@ -1,20 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-      "source": "The Block",
-      "at": 1796201740239,
-      "status": "posted"
-    },
-    {
-      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
-      "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
-      "source": "The Block",
-      "at": 1796297190183,
-      "status": "posted"
-    },
-    {
       "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
       "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
       "source": "CryptoSlate",
@@ -33,6 +19,13 @@
       "link": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
       "source": "Bitcoin Magazine",
       "at": 1796456158012,
+      "status": "posted"
+    },
+    {
+      "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
+      "link": "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
+      "source": "CryptoSlate",
+      "at": 1796576592810,
       "status": "posted"
     }
   ]

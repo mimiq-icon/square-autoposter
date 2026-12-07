@@ -1,13 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
-      "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
-      "source": "CryptoSlate",
-      "at": 1796403371746,
-      "status": "posted"
-    },
-    {
       "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
       "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
       "source": "CryptoSlate",
@@ -35,6 +28,13 @@
       "at": 1796630243099,
       "status": "posted",
       "etfFlow": "BTC"
+    },
+    {
+      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+      "source": "Decrypt",
+      "at": 1796680100185,
+      "status": "posted"
     }
   ]
 }

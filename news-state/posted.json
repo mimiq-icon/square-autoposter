@@ -27,6 +27,14 @@
       "source": "CryptoSlate",
       "at": 1796576592810,
       "status": "posted"
+    },
+    {
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+      "source": "The Block",
+      "at": 1796630243099,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }

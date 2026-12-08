@@ -1,20 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
-      "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
-      "source": "CryptoSlate",
-      "at": 1796428333727,
-      "status": "posted"
-    },
-    {
-      "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-      "link": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
-      "source": "Bitcoin Magazine",
-      "at": 1796456158012,
-      "status": "posted"
-    },
-    {
       "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
       "link": "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
       "source": "CryptoSlate",
@@ -35,6 +21,14 @@
       "source": "Decrypt",
       "at": 1796680100185,
       "status": "posted"
+    },
+    {
+      "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
+      "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/",
+      "source": "CryptoSlate",
+      "at": 1796761284513,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }

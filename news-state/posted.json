@@ -1,13 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
-      "link": "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
-      "source": "CryptoSlate",
-      "at": 1796576592810,
-      "status": "posted"
-    },
-    {
       "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
       "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
       "source": "The Block",
@@ -35,6 +28,13 @@
       "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
       "source": "The Block",
       "at": 1796794805497,
+      "status": "posted"
+    },
+    {
+      "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+      "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+      "source": "The Block",
+      "at": 1796849078815,
       "status": "posted"
     }
   ]

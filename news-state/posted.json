@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
-      "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/",
-      "source": "CryptoSlate",
-      "at": 1796761284513,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
       "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
       "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
       "source": "The Block",
@@ -27,6 +19,13 @@
       "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "at": 1796959302882,
+      "status": "posted"
+    },
+    {
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "at": 1797022014122,
       "status": "posted"
     }
   ]

@@ -1,21 +1,6 @@
 {
   "posted": [
     {
-      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-      "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-      "source": "The Block",
-      "at": 1796630243099,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "source": "Decrypt",
-      "at": 1796680100185,
-      "status": "posted"
-    },
-    {
       "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
       "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/",
       "source": "CryptoSlate",
@@ -35,6 +20,13 @@
       "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
       "source": "The Block",
       "at": 1796849078815,
+      "status": "posted"
+    },
+    {
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "at": 1796959302882,
       "status": "posted"
     }
   ]

@@ -1,20 +1,6 @@
 {
   "posted": [
     {
-      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-      "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-      "source": "The Block",
-      "at": 1796794805497,
-      "status": "posted"
-    },
-    {
-      "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-      "source": "The Block",
-      "at": 1796849078815,
-      "status": "posted"
-    },
-    {
       "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
       "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -27,6 +13,14 @@
       "source": "Cointelegraph",
       "at": 1797022014122,
       "status": "posted"
+    },
+    {
+      "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
+      "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+      "source": "CryptoSlate",
+      "at": 1797130145243,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }

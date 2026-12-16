@@ -1,13 +1,6 @@
 {
   "posted": [
     {
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1797022014122,
-      "status": "posted"
-    },
-    {
       "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
       "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
       "source": "CryptoSlate",
@@ -29,6 +22,13 @@
       "at": 1797234391835,
       "status": "posted",
       "etfFlow": "BTC"
+    },
+    {
+      "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
+      "link": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/",
+      "source": "CryptoSlate",
+      "at": 1797383089731,
+      "status": "posted"
     }
   ]
 }

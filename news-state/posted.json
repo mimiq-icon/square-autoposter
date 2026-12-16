@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
-      "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-      "source": "CryptoSlate",
-      "at": 1797130145243,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
       "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
       "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
       "source": "The Block",
@@ -28,6 +20,13 @@
       "link": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/",
       "source": "CryptoSlate",
       "at": 1797383089731,
+      "status": "posted"
+    },
+    {
+      "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
+      "link": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
+      "source": "CryptoSlate",
+      "at": 1797423573592,
       "status": "posted"
     }
   ]

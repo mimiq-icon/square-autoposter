@@ -4,7 +4,8 @@
     "bitcoin-fees",
     "stablecoin-supply",
     "what-is-tvl",
-    "how-difficulty-adjusts"
+    "how-difficulty-adjusts",
+    "market-cap-vs-volume"
   ],
-  "lastRunDay": "2026-12-13"
+  "lastRunDay": "2026-12-16"
 }

@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1797234391835,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
       "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
       "link": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/",
       "source": "CryptoSlate",
@@ -35,6 +27,13 @@
       "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
       "source": "CryptoSlate",
       "at": 1797473980506,
+      "status": "posted"
+    },
+    {
+      "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
+      "link": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/",
+      "source": "CryptoSlate",
+      "at": 1797500433444,
       "status": "posted"
     }
   ]

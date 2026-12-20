@@ -1,35 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
-      "link": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
-      "source": "CryptoSlate",
-      "at": 1797423573592,
-      "status": "posted"
-    },
-    {
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1797457304038,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
-      "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
-      "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
-      "source": "CryptoSlate",
-      "at": 1797473980506,
-      "status": "posted"
-    },
-    {
-      "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
-      "link": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/",
-      "source": "CryptoSlate",
-      "at": 1797500433444,
-      "status": "posted"
-    },
-    {
       "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
       "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
       "source": "The Block",
@@ -77,6 +48,14 @@
       "source": "CryptoSlate",
       "at": 1797666556302,
       "status": "posted"
+    },
+    {
+      "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+      "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+      "source": "CryptoSlate",
+      "at": 1797772464930,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }

@@ -1,20 +1,6 @@
 {
   "posted": [
     {
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1797601660110,
-      "status": "posted"
-    },
-    {
-      "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
-      "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
-      "source": "CryptoSlate",
-      "at": 1797619868672,
-      "status": "posted"
-    },
-    {
       "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
       "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
       "source": "Decrypt",
@@ -41,6 +27,13 @@
       "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
       "source": "The Block",
       "at": 1797842852481,
+      "status": "posted"
+    },
+    {
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "at": 1797879205344,
       "status": "posted"
     }
   ]

@@ -1,27 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-      "source": "The Block",
-      "at": 1797524985733,
-      "status": "posted"
-    },
-    {
-      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-      "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-      "source": "The Block",
-      "at": 1797541818820,
-      "status": "posted"
-    },
-    {
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-      "source": "The Block",
-      "at": 1797575430227,
-      "status": "posted"
-    },
-    {
       "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
       "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -56,6 +35,13 @@
       "at": 1797772464930,
       "status": "posted",
       "etfFlow": "BTC"
+    },
+    {
+      "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+      "source": "The Block",
+      "at": 1797842852481,
+      "status": "posted"
     }
   ]
 }

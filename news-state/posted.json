@@ -1,13 +1,6 @@
 {
   "posted": [
     {
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1797879205344,
-      "status": "posted"
-    },
-    {
       "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
       "link": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
       "source": "CryptoSlate",
@@ -47,6 +40,13 @@
       "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
       "source": "Bitcoin Magazine",
       "at": 1798137681017,
+      "status": "posted"
+    },
+    {
+      "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+      "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
+      "source": "CryptoSlate",
+      "at": 1798154805025,
       "status": "posted"
     }
   ]

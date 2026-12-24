@@ -1,21 +1,6 @@
 {
   "posted": [
     {
-      "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
-      "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
-      "source": "CryptoSlate",
-      "at": 1797772464930,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
-      "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-      "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-      "source": "The Block",
-      "at": 1797842852481,
-      "status": "posted"
-    },
-    {
       "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
       "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -55,6 +40,13 @@
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
       "source": "The Block",
       "at": 1798019509040,
+      "status": "posted"
+    },
+    {
+      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+      "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+      "source": "Bitcoin Magazine",
+      "at": 1798137681017,
       "status": "posted"
     }
   ]

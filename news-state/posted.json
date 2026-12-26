@@ -1,20 +1,6 @@
 {
   "posted": [
     {
-      "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
-      "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
-      "source": "CryptoSlate",
-      "at": 1797992085106,
-      "status": "posted"
-    },
-    {
-      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-      "source": "The Block",
-      "at": 1798019509040,
-      "status": "posted"
-    },
-    {
       "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
       "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
       "source": "Bitcoin Magazine",
@@ -34,6 +20,14 @@
       "source": "CryptoSlate",
       "at": 1798242933207,
       "status": "posted"
+    },
+    {
+      "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+      "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+      "source": "CryptoSlate",
+      "at": 1798289647281,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }

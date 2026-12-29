@@ -1,13 +1,6 @@
 {
   "posted": [
     {
-      "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-      "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
-      "source": "CryptoSlate",
-      "at": 1798242933207,
-      "status": "posted"
-    },
-    {
       "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
       "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
       "source": "CryptoSlate",
@@ -57,6 +50,14 @@
       "source": "CryptoSlate",
       "at": 1798484205349,
       "status": "posted"
+    },
+    {
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "at": 1798541362116,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }

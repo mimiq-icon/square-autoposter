@@ -1,13 +1,6 @@
 {
   "posted": [
     {
-      "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-      "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-      "source": "The Block",
-      "at": 1798321427235,
-      "status": "posted"
-    },
-    {
       "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
       "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
       "source": "CryptoSlate",
@@ -49,6 +42,13 @@
       "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "at": 1798569977131,
+      "status": "posted"
+    },
+    {
+      "title": "Coinbase attacker generated $178 million in apparent deposits using the same USDC",
+      "link": "https://cryptoslate.com/coinbase-attacker-generated-178-million-in-apparent-deposits-using-the-same-usdc/",
+      "source": "CryptoSlate",
+      "at": 1798590676340,
       "status": "posted"
     }
   ]

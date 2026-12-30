@@ -1,21 +1,6 @@
 {
   "posted": [
     {
-      "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
-      "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
-      "source": "CryptoSlate",
-      "at": 1798387478762,
-      "status": "posted"
-    },
-    {
-      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-      "source": "The Block",
-      "at": 1798403843675,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
       "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
       "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
       "source": "The Block",
@@ -56,6 +41,13 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
       "source": "The Block",
       "at": 1798646444667,
+      "status": "posted"
+    },
+    {
+      "title": "A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains",
+      "link": "https://cryptoslate.com/a-bitcoin-etf-promising-full-downside-protection-needs-a-72-5-rebound-before-investors-see-gains/",
+      "source": "CryptoSlate",
+      "at": 1798668075330,
       "status": "posted"
     }
   ]

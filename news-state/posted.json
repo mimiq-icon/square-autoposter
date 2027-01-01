@@ -1,21 +1,6 @@
 {
   "posted": [
     {
-      "title": "Justin Sun’s father trims Tron Inc. stake by $223 million as rival treasury stocks tumble",
-      "link": "https://cryptoslate.com/justin-suns-father-trims-tron-inc-stake-by-223-million-as-rival-treasury-stocks-tumble/",
-      "source": "CryptoSlate",
-      "at": 1798484205349,
-      "status": "posted"
-    },
-    {
-      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "at": 1798541362116,
-      "status": "posted",
-      "etfFlow": "BTC"
-    },
-    {
       "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
       "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -65,6 +50,14 @@
       "source": "CryptoSlate",
       "at": 1798742382737,
       "status": "posted"
+    },
+    {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "at": 1798821590930,
+      "status": "posted",
+      "etfFlow": "BTC"
     }
   ]
 }
